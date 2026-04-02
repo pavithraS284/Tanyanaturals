@@ -1,0 +1,9 @@
+[submodule "Admin"]
+	path = Admin
+	url = https://github.com/pavithraS284/Tanyanaturals.git/Admin.git
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/pavithraS284/Tanyanaturals.git/Backend.git
+[submodule "Frontend"]
+	path = Frontend
+	url = https://github.com/pavithraS284/Tanyanaturals.git/Frontend.git
